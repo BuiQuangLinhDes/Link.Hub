@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f4fb" />
+  <meta name="description" content="Cổng truy cập các website cá nhân của bạn." />
+  <title>Link.Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Trang chủ">
+      <img class="brand-logo" src="logo-linhdesign.png" alt="LinhDesign" />
+      <span class="brand-copy"><strong>Link.Hub</strong><small>By BuiQuangLinhDes</small></span>
+    </a>
+    <span class="top-note"><i></i> Một nơi, mọi lối tắt</span>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-orb orb-a"></div><div class="hero-orb orb-b"></div>
+      <div class="hero-content" aria-live="polite">
+        <div class="hero-slide is-active">
+          <span class="eyebrow"><span>✦</span> CHÀO MỪNG BẠN GHÉ QUA</span>
+          <h1>Mọi website<br />của mình, <em>ở đây.</em></h1>
+          <p>Một góc nhỏ để mở nhanh những điều mình đã tạo ra.</p>
+          <a class="hero-link" href="#websites">Khám phá các website <span>↓</span></a>
+        </div>
+        <div class="hero-slide" aria-hidden="true">
+          <span class="eyebrow"><span>✦</span> MỘT ĐIỂM CHẠM</span>
+          <h1>Từ ý tưởng<br />đến <em>thế giới số.</em></h1>
+          <p>Những dự án, câu chuyện và trải nghiệm mình muốn chia sẻ.</p>
+          <a class="hero-link" href="#websites">Đi đến bộ sưu tập <span>↓</span></a>
+        </div>
+        <div class="hero-slide" aria-hidden="true">
+          <span class="eyebrow"><span>✦</span> KHÔNG GIAN CỦA LINH</span>
+          <h1>Khám phá<br />điều <em>mình làm.</em></h1>
+          <p>Chọn một tấm thẻ bên dưới để ghé thăm từng website.</p>
+          <a class="hero-link" href="#websites">Xem các lối vào <span>↓</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="art-star">✳</div><div class="art-label">MY<br />DIGITAL<br />SPACE</div></div>
+      <div class="hero-controls" aria-label="Điều khiển nội dung chào mừng">
+        <button class="hero-arrow" id="hero-prev" aria-label="Nội dung trước">←</button>
+        <div class="hero-dots" role="tablist" aria-label="Chọn nội dung"></div>
+        <button class="hero-arrow" id="hero-next" aria-label="Nội dung tiếp theo">→</button>
+      </div>
+    </section>
+    <section class="directory" id="websites">
+      <div class="section-heading"><div><span class="section-kicker">BỘ SƯU TẬP</span><h2>Những góc nhỏ của mình</h2></div><span class="count"><b id="site-count">04</b> WEBSITE</span></div>
+      <div class="cards" id="cards"></div>
+      <p class="footnote">Được gom lại trong một góc nhỏ <span>✳</span></p>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> Link.Hub</span><span>Thiết kế với <b>✳</b></span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
