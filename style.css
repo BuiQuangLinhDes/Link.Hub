@@ -55,6 +55,7 @@ body{background:linear-gradient(145deg,#faf8fd 0%,#f5f1fb 52%,#fbf6f8 100%)}
 .card-indicator:hover{transform:translateY(-2px);border-color:var(--indicator-color);color:var(--indicator-color)}
 .card-indicator.is-lit,.card-indicator[aria-pressed=true]{background:linear-gradient(135deg,color-mix(in srgb,var(--indicator-color),white 14%),var(--indicator-color));border-color:var(--indicator-color);color:white;box-shadow:0 0 9px color-mix(in srgb,var(--indicator-color),transparent 30%),0 0 24px color-mix(in srgb,var(--indicator-color),transparent 55%),inset 0 1px #ffffff70}
 .card-indicator[aria-pressed=true]{transform:translateY(-2px) scale(1.04)}
-.cards-track.is-focused{animation:none;transform:translateX(var(--focus-x,0px));transition:none}
-.cards-track.is-focused.is-moving{transition:transform .65s cubic-bezier(.2,.8,.2,1)}
+.cards-track.is-focused{animation-play-state:paused!important;translate:var(--focus-x,0px) 0;transition:none}
+.cards-track.is-focused.is-moving{transition:translate .65s cubic-bezier(.2,.8,.2,1)}
+.cards-viewport:hover .site-card,.cards-viewport:focus-within .site-card{animation-play-state:paused}
 @media(max-width:560px){.card-indicators{gap:6px;margin-top:20px}.card-indicator{min-height:33px;padding:7px 6px;font-size:8px}.card-indicator.is-lit{width:auto;height:auto}}

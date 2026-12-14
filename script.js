@@ -1,6 +1,6 @@
 // Sửa danh sách này để thêm website của bạn. Thay url mẫu bằng đường dẫn thật.
 const websites = [
-  { name: "Link.POD", description: "Tra Cứu Hình Ảnh Đơn Hàng", category: "ON LIVE", icon: "🔍", color: "#7754bd", wash: "#f0eafd", url: "https://buiquanglinhdes.github.io/Link.POD/" },
+  { name: "Link.POD", description: "Tra Cứu Hình Ảnh Đơn Hàng", category: "Đang Hoạt Động", icon: "🔍", color: "#7754bd", wash: "#f0eafd", url: "https://buiquanglinhdes.github.io/Link.POD/" },
   { name: "Link.Search", description: "Tìm Kiếm Dữ Liệu Và Khám Phá", category: "Đang Phát Triển", icon: "📑", color: "#d47b57", wash: "#fff0e9", url: "https://example.com" },
   { name: "Link.Flow", description: "Quy Trình Tự Động Hoá", category: "Đang Phát Triển", icon: "🤖", color: "#4d9c88", wash: "#e8f6f1", url: "https://example.com" },
   { name: "Link.Finance", description: "Quản Lý Tài Chính", category: "Đang Phát Triển", icon: "💸", color: "#6685c4", wash: "#edf2ff", url: "https://example.com" }
@@ -72,9 +72,9 @@ function updateCardIndicator() {
     indicators.forEach((indicator, i) => indicator.classList.toggle("is-lit", i === activeIndex));
     lastLitIndicator = activeIndex;
   }
-  requestAnimationFrame(updateCardIndicator);
 }
-requestAnimationFrame(updateCardIndicator);
+updateCardIndicator();
+setInterval(updateCardIndicator, 100);
 
 // Carousel nội dung trong banner chào mừng.
 const slides = [...document.querySelectorAll(".hero-slide")];
