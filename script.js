@@ -3,7 +3,7 @@ const websites = [
   { name: "Link.POD", description: "Tra Cứu Hình Ảnh Đơn Hàng", category: "Đang Hoạt Động", icon: "🔍", color: "#7754bd", wash: "#f0eafd", url: "https://buiquanglinhdes.github.io/Link.POD/" },
   { name: "Link.Search", description: "Tìm Kiếm Dữ Liệu Và Khám Phá", category: "Đang Phát Triển", icon: "📑", color: "#d47b57", wash: "#fff0e9", url: "https://example.com" },
   { name: "Link.Flow", description: "Quy Trình Tự Động Hoá", category: "Đang Phát Triển", icon: "🤖", color: "#4d9c88", wash: "#e8f6f1", url: "https://example.com" },
-  { name: "Link.Finance", description: "Quản Lý Dư Nợ", category: "Đang Hoạt Động", icon: "💸", color: "#6685c4", wash: "#edf2ff", url: "https://linkfinance.netlify.app/" }
+  { name: "Link.Finance", description: "Quản Lý Dư Nợ", category: "Đang Hoạt Động", icon: "💸", color: "#6685c4", wash: "#edf2ff", url: "https://buiquanglinhdes.github.io/Link.Finance/" }
 ];
 const cards = document.querySelector("#cards");
 const cardMarkup = websites.map((site, index) => `
